@@ -1,0 +1,29 @@
+name: Live TV Playlist
+
+on:
+  #schedule:
+  #  - cron: '*/10 * * * *'  # cada 10 min (tokens expiran rápido)
+  workflow_dispatch: {}      # permite ejecutar manual
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install requests
+
+      - name: Run script
+        run: python livetv.py
+
+      - name: Upload playlist
+        uses: actions/upload-artifact@v4
+        with:
+          name: playlist
+          path: playlist.m3u
+          retention-days: 1   
