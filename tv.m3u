@@ -1,2 +1,11 @@
 #EXTINF:-1 tvg-id="entchannel" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-channel.webp" group-title="Infantil",Ent Channel (LATAM)
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="entchannel2" tvg-logo="https://www.40mediagroup.com/channels/sm/ent-channel.webp" group-title="Infantil",Ent Channel 2 (LATAM)
+#EXTVLCOPT:inputstream.adaptive.manifest_type=hls
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="68223" tvg-logo="https://cltv.tmsimg.com/assets/s16496_ld_h15_ad.png?w=360&h=270" group-title="Infantil",Adult Swim (LATAM)
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey.
+#KODIPROP:inputstream.adaptive.license_key=233acf46698eb30c37dd52677d8014a2:8ded0edf602914075472a2f335831b4d
+https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(TRU_TV_HD)/manifest.mpd
