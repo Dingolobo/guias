@@ -2,16 +2,13 @@
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"je0O32ApFAdUcqLzNYMbTQ","kid":"IzrPRmmOsww33VJnfYAUog"}],"type":"temporary"}
 https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(TRU_TV_HD)/manifest.mpd?test1
-
 #EXTINF:-1 tvg-id="padding" tvg-logo="https://cltv.tmsimg.com/assets/s16496_ld_h15_ad.png?w=360&h=270" group-title="Infantil",padding base64
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"je0O32ApFAdUcqLzNYMbTQ==","kid":"IzrPRmmOsww33VJnfYAUog=="}],"type":"temporary"}
 https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(TRU_TV_HD)/manifest.mpd?test2
-
 #EXTINF:-1 tvg-id="line" tvg-logo="https://cltv.tmsimg.com/assets/s16496_ld_h15_ad.png?w=360&h=270" group-title="Infantil",una linea
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|233acf46698eb30c37dd52677d8014a2:8ded0edf602914075472a2f335831b4d
 https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(TRU_TV_HD)/manifest.mpd?test3
-
 #EXTINF:-1 tvg-id="orig" tvg-logo="https://cltv.tmsimg.com/assets/s16496_ld_h15_ad.png?w=360&h=270" group-title="Infantil",original
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=233acf46698eb30c37dd52677d8014a2:8ded0edf602914075472a2f335831b4d
