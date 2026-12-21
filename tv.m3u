@@ -12,4 +12,4 @@ https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(T
 https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(TRU_TV_HD)/manifest.mpd
 
 #EXTINF:-1 tvg-id="3" tvg-logo="https://cltv.tmsimg.com/assets/s16496_ld_h15_ad.png?w=360&h=270" group-title="Infantil",parametro
-https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(TRU_TV_HD)/manifest.mpd|drmScheme=clearkey&drmLicense=233acf46698eb30c37dd52677d8014a2:8ded0edf602914075472a2f335831b4d
+https://mxlivechannelsvosdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(TRU_TV_HD)/manifest.mpd?|drmScheme=clearkey&drmLicense=233acf46698eb30c37dd52677d8014a2:8ded0edf602914075472a2f335831b4d
