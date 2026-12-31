@@ -1,14 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="aztecah265" tvg-logo="" group-title="Entretenimiento",aztecah265
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey.cbcs
-#KODIPROP:inputstream.adaptive.license_key=032ff89fbebc3ddb96b84ab3a54a12cf:34eb53948023be25f66f7ef5fb63a34d
-#KODIPROP:inputstream.adaptive.license_key_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Origin=https://izzigo.tv/&Referer=https://izzigo.tv/
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Origin=https://izzigo.tv/&Referer=https://izzigo.tv/
-https://zap-live1-ott.izzigo.tv/6/out/u/dash/AZTECA-7-HD-H265/default.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="mega" tvg-logo="" group-title="Entretenimiento",megacable
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
